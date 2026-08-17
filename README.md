@@ -25,7 +25,7 @@ The infrastructure consists of:
 
 ## Architecture Diagram
 
-![Architecture Diagram](architecture/architecture-diagram.png)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9113e63f-7948-4136-ad79-0500c41fcb80" />
 
 ## Architecture
 
